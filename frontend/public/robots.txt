@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /signup
+Allow: /forgot-password
+Disallow: /revise/
+Disallow: /settings
+Disallow: /folders/
+Disallow: /create
+Disallow: /practiced
+Disallow: /dashboard
+
+Sitemap: https://memoriq.app/sitemap.xml
